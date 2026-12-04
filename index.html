@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToggleMind Labs — Practical AI, Robotics &amp; Electronics for Schools</title>
+  <meta
+    name="description"
+    content="ToggleMind Labs, based in Siliguri, West Bengal, partners with schools to teach AI/ML, Agentic AI, Electronics, and Robotics across Science, Commerce, and Arts."
+  />
+  <meta name="author" content="ToggleMind Labs" />
+  <meta name="copyright" content="Copyright © 2026 ToggleMind Labs. All Rights Reserved." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'; object-src 'none';"
+  />
+  <link rel="icon" href="assets/logo1.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="ToggleMind Labs Home">
+        <img src="assets/logo2.jpg" alt="ToggleMind Labs emblem" class="brand-logo" />
+        <span class="brand-text">
+          <strong>ToggleMind Labs</strong>
+          <small>Siliguri, West Bengal</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a class="nav-item" href="#programs">Programs</a>
+        <a class="nav-item" href="#how-it-works">How it works</a>
+        <a class="nav-item" href="b2school.html">B2School</a>
+        <a class="nav-item" href="collaborations.html">Schools</a>
+        <a class="nav-item" href="founder.html">Founder</a>
+        <a class="btn btn-sm btn-primary" href="#contact">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow hero-stagger hero-stagger-1">Curiosity Matters, Not Stream or Class</p>
+          <h1 class="hero-stagger hero-stagger-2">Where West Bengal’s curious students build AI, robots, and real hardware.</h1>
+          <div class="stream-pills hero-stagger hero-stagger-3" aria-label="Open to all academic streams">
+            <span class="stream-tag"><span class="stream-dot"></span>Science</span>
+            <span class="stream-tag"><span class="stream-dot"></span>Commerce</span>
+            <span class="stream-tag"><span class="stream-dot"></span>Arts &amp; Humanities</span>
+          </div>
+          <p class="lead hero-stagger hero-stagger-4">
+            Most students across West Bengal only get to touch real AI tools or hardware late in
+            college—or assume those skills belong only to the Science stream. Based in
+            <strong>Siliguri</strong>, <strong>ToggleMind Labs</strong> works directly with schools
+            to run practical <strong>AI / ML</strong>, <strong>Agentic AI</strong>,
+            <strong>Electronics</strong>, and <strong>Robotics</strong> workshops using your existing
+            computer lab, one room, and our <strong>Custom Kits</strong>—so curious students from
+            any stream or class can start building now.
+          </p>
+          <div class="hero-actions hero-stagger hero-stagger-5">
+            <a href="b2school.html" class="btn btn-primary">Explore B2School Partnership</a>
+            <a href="#programs" class="btn btn-secondary">See What Students Build</a>
+          </div>
+        </div>
+
+        <!-- Rich Hero Student Build Showcase (Nano Banana Photo) -->
+        <div class="hero-visual hero-stagger-media" aria-label="ToggleMind Labs Student Workshop">
+          <div class="showcase-topbar">
+            <div class="showcase-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span><span class="live-dot" aria-hidden="true"></span>ToggleMind Labs · Hands-On School Workshop</span>
+            <span class="showcase-badge">All Streams</span>
+          </div>
+
+          <div class="showcase-body">
+            <div class="media-skeleton">
+              <img
+                src="assets/hero-workshop.jpg"
+                alt="Students collaborating around laptops and electronics robotics kits in a bright school lab"
+                class="hero-photo"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="hero-visual-caption">
+            <div><strong data-count="50" data-suffix=" Students">50 Students</strong><span>10 teams of 5</span></div>
+            <div><strong data-count="8" data-suffix=" Classes / Month">8 Classes / Month</strong><span>4 AI + 4 Hardware</span></div>
+            <div><strong>Zero Lab Capex</strong><span>Uses existing campus rooms</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four Areas / Tracks + Stream Matrix Table -->
+    <section id="programs" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">What We Offer</p>
+          <h2>Four areas, taught hands-on</h2>
+          <p>
+            Every session is built around creating something tangible rather than abstract “rocket
+            science.” Open to Science, Commerce, and Arts students—we adapt pace and projects to each cohort.
+          </p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Course tracks">
+          <button class="tab-btn" role="tab" aria-selected="true" aria-controls="tab-aiml" data-tab="tab-aiml">
+            AI / ML
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-agentic" data-tab="tab-agentic">
+            Agentic AI
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-electronics" data-tab="tab-electronics">
+            Electronics
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-robotics" data-tab="tab-robotics">
+            Robotics
+          </button>
+        </div>
+
+        <!-- Tab 1: AI / ML -->
+        <div id="tab-aiml" class="tab-panel active" role="tabpanel">
+          <div class="track-visual-frame">
+            <div class="media-skeleton">
+              <img
+                src="assets/track-ai.jpg"
+                alt="Students working on Python, machine learning models, and Agentic AI workflows in a school computer lab"
+                class="track-photo"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div>
+            <div class="track-badge-row">
+              <span class="track-chip">Computer Lab</span>
+              <span class="track-chip">All Streams</span>
+            </div>
+            <h3>AI and Machine Learning</h3>
+            <p class="lead">
+              Students learn how modern AI systems work from first principles—starting with clean data
+              and Python logic inside the school’s existing computer lab.
+            </p>
+            <ul class="track-points">
+              <li>From clear Python logic to structured data analysis</li>
+              <li>Training and testing practical classification and prediction models</li>
+              <li>Stream-friendly projects: financial trends (Commerce), text archives (Arts), sensor data (Science)</li>
+              <li>Understanding model accuracy, bias, and real-world limits</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Tab 2: Agentic AI -->
+        <div id="tab-agentic" class="tab-panel" role="tabpanel">
+          <div class="track-visual-frame">
+            <svg viewBox="0 0 480 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Agentic AI multi-step workflow execution diagram">
+              <rect width="480" height="310" rx="10" fill="#0A1132" />
+              <rect x="0" y="0" width="480" height="36" rx="10" fill="#111C44" />
+              <text x="20" y="22" fill="#E2E8F0" font-family="monospace" font-size="11.5">agent_runner.py · Multi-Step Workflow</text>
+
+              <rect x="24" y="60" width="124" height="70" rx="8" fill="#1D4ED8" />
+              <text x="86" y="88" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">1. Plan Goal</text>
+              <text x="86" y="108" text-anchor="middle" fill="#DBEAFE" font-family="system-ui, sans-serif" font-size="10.5">Break down brief</text>
+
+              <line x1="148" y1="95" x2="178" y2="95" stroke="#38BDF8" stroke-width="2.5" class="flow-dash" />
+              <polygon points="178,90 188,95 178,100" fill="#38BDF8" />
+
+              <rect x="188" y="60" width="124" height="70" rx="8" fill="#16214D" stroke="#38BDF8" stroke-width="1.5" />
+              <text x="250" y="88" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">2. Use Tools</text>
+              <text x="250" y="108" text-anchor="middle" fill="#93C5FD" font-family="system-ui, sans-serif" font-size="10.5">Files · Tables · Calc</text>
+
+              <line x1="312" y1="95" x2="342" y2="95" stroke="#38BDF8" stroke-width="2.5" class="flow-dash" />
+              <polygon points="342,90 352,95 342,100" fill="#38BDF8" />
+
+              <rect x="352" y="60" width="104" height="70" rx="8" fill="#0284C7" />
+              <text x="404" y="88" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">3. Verify ✓</text>
+              <text x="404" y="108" text-anchor="middle" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="10.5">Check facts</text>
+
+              <rect x="24" y="152" width="432" height="134" rx="8" fill="#0F172A" stroke="#1E3A8A" />
+              <text x="40" y="176" fill="#7DD3FC" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">LIVE AGENT EXECUTION TRACE</text>
+              <rect x="40" y="188" width="400" height="24" rx="4" fill="#16214D" />
+              <text x="50" y="204" fill="#E2E8F0" font-family="monospace" font-size="10.5">[Commerce] Summarize monthly ledger &amp; flag anomalies  ✓</text>
+              <rect x="40" y="218" width="400" height="24" rx="4" fill="#16214D" />
+              <text x="50" y="234" fill="#E2E8F0" font-family="monospace" font-size="10.5">[Arts]     Build citation-checked history archive     ✓</text>
+              <rect x="40" y="248" width="400" height="24" rx="4" fill="#16214D" />
+              <text x="50" y="264" fill="#E2E8F0" font-family="monospace" font-size="10.5">[Science]  Parse sensor log &amp; draft lab conclusion    ✓</text>
+            </svg>
+          </div>
+          <div>
+            <div class="track-badge-row">
+              <span class="track-chip">4 AI Sessions / Month</span>
+              <span class="track-chip">Workflow Automation</span>
+            </div>
+            <h3>Agentic AI Workflows</h3>
+            <p class="lead">
+              Students go beyond basic chat prompts to design structured AI agents that plan tasks,
+              query documents, use tools, and verify their own outputs.
+            </p>
+            <ul class="track-points">
+              <li>Prompt engineering and reliable step-by-step task decomposition</li>
+              <li>Connecting AI agents to spreadsheets, notes, and structured tools</li>
+              <li>Building practical study, research, and automation assistants across streams</li>
+              <li>4 dedicated sessions/month in the school computer lab</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Tab 3: Electronics -->
+        <div id="tab-electronics" class="tab-panel" role="tabpanel">
+          <div class="track-visual-frame">
+            <svg viewBox="0 0 480 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electronics breadboard, microcontroller, and sensor custom kit workbench">
+              <rect width="480" height="310" rx="10" fill="#F8FAFC" />
+              <path d="M0 40 H480 M0 80 H480 M0 120 H480 M0 160 H480 M0 200 H480 M0 240 H480 M0 280 H480" stroke="#E2E8F0" stroke-width="1" />
+              <path d="M40 0 V310 M80 0 V310 M120 0 V310 M160 0 V310 M200 0 V310 M240 0 V310 M280 0 V310 M320 0 V310 M360 0 V310 M400 0 V310 M440 0 V310" stroke="#E2E8F0" stroke-width="1" />
+
+              <rect x="26" y="42" width="166" height="142" rx="10" fill="#0A1132" />
+              <rect x="16" y="72" width="22" height="34" rx="2" fill="#94A3B8" />
+              <rect x="80" y="84" width="58" height="58" rx="4" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />
+              <text x="109" y="117" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="700">ATmega</text>
+              <g fill="#38BDF8">
+                <rect x="50" y="50" width="8" height="8" rx="1" /><rect x="64" y="50" width="8" height="8" rx="1" />
+                <rect x="78" y="50" width="8" height="8" rx="1" /><rect x="92" y="50" width="8" height="8" rx="1" />
+                <rect x="106" y="50" width="8" height="8" rx="1" /><rect x="120" y="50" width="8" height="8" rx="1" />
+                <rect x="134" y="50" width="8" height="8" rx="1" /><rect x="148" y="50" width="8" height="8" rx="1" />
+              </g>
+              <circle cx="164" cy="162" r="5" fill="#22C55E" class="led-pulse" />
+              <text x="42" y="168" fill="#93C5FD" font-family="monospace" font-size="10">CUSTOM KIT BOARD</text>
+
+              <rect x="234" y="42" width="220" height="142" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" />
+              <line x1="246" y1="58" x2="442" y2="58" stroke="#EF4444" stroke-width="2" />
+              <line x1="246" y1="168" x2="442" y2="168" stroke="#2563EB" stroke-width="2" />
+              <rect x="246" y="109" width="196" height="8" rx="2" fill="#E2E8F0" />
+              <circle cx="286" cy="88" r="9" fill="#0284C7" class="led-pulse" />
+              <circle cx="286" cy="88" r="4" fill="#7DD3FC" class="led-pulse" />
+              <circle cx="326" cy="88" r="9" fill="#F59E0B" class="led-pulse-alt" />
+              <circle cx="326" cy="88" r="4" fill="#FDE68A" class="led-pulse-alt" />
+              <rect x="278" y="128" width="16" height="7" rx="2" fill="#D97706" />
+              <rect x="318" y="128" width="16" height="7" rx="2" fill="#D97706" />
+
+              <rect x="364" y="72" width="70" height="34" rx="5" fill="#1D4ED8" />
+              <circle cx="382" cy="89" r="11" fill="#E2E8F0" stroke="#0A1132" stroke-width="2" />
+              <circle cx="416" cy="89" r="11" fill="#E2E8F0" stroke="#0A1132" stroke-width="2" />
+
+              <path d="M124 54 C160 12, 240 20, 286 78" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round" />
+              <path d="M138 54 C180 24, 270 28, 326 78" fill="none" stroke="#0284C7" stroke-width="3" stroke-linecap="round" />
+              <path d="M152 54 C210 18, 340 20, 398 72" fill="none" stroke="#0A1132" stroke-width="2.5" stroke-linecap="round" />
+
+              <rect x="26" y="206" width="428" height="78" rx="10" fill="#0A1132" />
+              <rect x="42" y="222" width="124" height="46" rx="6" fill="#1D4ED8" />
+              <text x="104" y="243" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">CUSTOM KITS</text>
+              <text x="104" y="259" text-anchor="middle" fill="#DBEAFE" font-family="system-ui, sans-serif" font-size="10">10 Student Teams</text>
+              <text x="182" y="241" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">
+                1 Allotted Room · Safe Breadboard &amp; Sensor Labs
+              </text>
+              <text x="182" y="261" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">
+                Branded ToggleMind Custom Kits maintained for every batch
+              </text>
+            </svg>
+          </div>
+          <div>
+            <div class="track-badge-row">
+              <span class="track-chip">1 Allotted Room</span>
+              <span class="track-chip">ToggleMind Custom Kits</span>
+            </div>
+            <h3>Electronics &amp; Embedded Systems</h3>
+            <p class="lead">
+              Conducted in one allotted school room, students wire real breadboard circuits, test
+              signals, and program microcontrollers in collaborative teams of 5.
+            </p>
+            <ul class="track-points">
+              <li>Safe fundamentals: voltage, current, breadboards, and multimeter testing</li>
+              <li>Interfacing ultrasonic, temperature, IR, and light sensors</li>
+              <li>Microcontroller programming from blinking LEDs to smart classroom utilities</li>
+              <li>Curated Custom Kits with ToggleMind Labs stickers and guided maintenance</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Tab 4: Robotics -->
+        <div id="tab-robotics" class="tab-panel" role="tabpanel">
+          <div class="track-visual-frame">
+            <div class="media-skeleton">
+              <img
+                src="assets/track-robotics.jpg"
+                alt="Students wiring electronics breadboards, sensors, and assembling a robotics car in class"
+                class="track-photo"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div>
+            <div class="track-badge-row">
+              <span class="track-chip">10 Teams × 5 Students</span>
+              <span class="track-chip">Quarterly Scaling</span>
+            </div>
+            <h3>Robotics &amp; Physical Systems</h3>
+            <p class="lead">
+              Students turn code and circuits into moving machines—assembling chassis, motor drivers,
+              and autonomous sensor logic step by step.
+            </p>
+            <ul class="track-points">
+              <li>Mechanical chassis assembly, DC motors, and motor-driver wiring</li>
+              <li>Line-following, obstacle-avoidance, and controlled movement logic</li>
+              <li>Progressively upgraded hardware components across terms</li>
+              <li>Team-based debugging and live school showcase demonstrations</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Tabular Chart 1: Cross-Stream Project Matrix -->
+        <div class="table-card" aria-label="Cross-stream curriculum matrix">
+          <div class="table-card-head">
+            <h3>Curiosity Over Stream — What Every Student Builds</h3>
+            <span>Same workshop · Tailored project outcomes for Science, Commerce &amp; Arts</span>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Track</th>
+                  <th scope="col">Core Skills</th>
+                  <th scope="col">Science Build</th>
+                  <th scope="col">Commerce Build</th>
+                  <th scope="col">Arts &amp; Humanities Build</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="track-pill">AI / ML</span></td>
+                  <td>Python logic, clean datasets, model evaluation</td>
+                  <td>Sensor anomaly &amp; weather trend predictor</td>
+                  <td>Demand forecasting &amp; expense classifier</td>
+                  <td>Historical text &amp; topic analyzer</td>
+                </tr>
+                <tr>
+                  <td><span class="track-pill">Agentic AI</span></td>
+                  <td>Task planning, tool calling, output checks</td>
+                  <td>Lab report summarizer &amp; citation checker</td>
+                  <td>Automated ledger &amp; inventory helper</td>
+                  <td>Interactive study archive &amp; research agent</td>
+                </tr>
+                <tr>
+                  <td><span class="track-pill">Electronics</span></td>
+                  <td>Breadboards, sensors, microcontrollers</td>
+                  <td>Smart classroom light &amp; temperature node</td>
+                  <td>Automated queue / counter display unit</td>
+                  <td>Touch-responsive interactive exhibit panel</td>
+                </tr>
+                <tr>
+                  <td><span class="track-pill">Robotics</span></td>
+                  <td>Motor drivers, autonomous sensing, debugging</td>
+                  <td>Obstacle-avoiding &amp; line-following rover</td>
+                  <td>Mini warehouse-sorting delivery bot</td>
+                  <td>Kinetic stage prop &amp; gesture-guided bot</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How a workshop works + Campus Partnership Comparison Table -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Principal Partnership Flow</p>
+          <h2>How a school partnership works</h2>
+          <p>
+            Simple on purpose. We sit down with school leadership first so space, schedule, and
+            student outcomes are clear before anything starts—zero heavy lab construction required.
+          </p>
+        </div>
+
+        <div class="steps-rule" aria-hidden="true"></div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-head">
+              <span class="step-num">1</span>
+              <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>Sit down with us</h3>
+            <p>
+              We meet the principal, inspect existing computer lab availability and one allotted room,
+              and open enrollment across Science, Commerce, and Arts.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-head">
+              <span class="step-num">2</span>
+              <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <h3>Align the 8-class plan</h3>
+            <p>
+              We structure a 50-student batch (10 groups of 5) with 8 sessions/month—4 AI / Agentic AI
+              classes and 4 Robotics &amp; Electronics classes.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-head">
+              <span class="step-num">3</span>
+              <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                <line x1="12" y1="22.08" x2="12" y2="12" />
+              </svg>
+            </div>
+            <h3>We bring Custom Kits</h3>
+            <p>
+              Our mentors and trained student TAs arrive with ToggleMind Custom Kits and guide
+              students hands-on so every group builds real projects.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-head">
+              <span class="step-num">4</span>
+              <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                <polyline points="17 6 23 6 23 12" />
+              </svg>
+            </div>
+            <h3>Showcase &amp; scale</h3>
+            <p>
+              Each term, teams progress to richer hardware and AI capstones and present working
+              demonstrations to the principal and parents.
+            </p>
+          </article>
+        </div>
+
+        <!-- Tabular Chart 2: School vs ToggleMind Responsibilities -->
+        <div class="table-card" aria-label="Campus partnership responsibilities">
+          <div class="table-card-head">
+            <h3>Campus Fit — Zero Heavy Lab Construction Required</h3>
+            <span>Clear division of responsibilities</span>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Area</th>
+                  <th scope="col">What the Partner School Provides</th>
+                  <th scope="col">What ToggleMind Labs Provides</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>AI / ML &amp; Agentic AI</strong></td>
+                  <td>Existing school computer lab access (4 sessions/month)</td>
+                  <td>Full curriculum, mentors, student TAs, and practical workflows</td>
+                </tr>
+                <tr>
+                  <td><strong>Electronics &amp; Robotics</strong></td>
+                  <td>One allotted classroom/activity room (4 sessions/month)</td>
+                  <td>ToggleMind Custom Kits for 10 teams of 5 + safe hands-on supervision</td>
+                </tr>
+                <tr>
+                  <td><strong>Student Enrollment</strong></td>
+                  <td>50 curious students across Science, Commerce, and Arts</td>
+                  <td>Structured 10-team mentorship and quarterly project showcases</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="steps-footer">
+          <a href="b2school.html" class="btn btn-primary">Click Here for Full B2School Details</a>
+          <span class="steps-caption">
+            View the complete B2School batch model, 8-class schedule, and transparent partnership structure.
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who this is for -->
+    <section id="who-its-for" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Built For Campus Stakeholders</p>
+          <h2>Who this is for</h2>
+        </div>
+
+        <div class="audience-grid">
+          <div class="audience-item">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 21h18" />
+                <path d="M5 21V7l7-4 7 4v14" />
+                <path d="M9 21v-6h6v6" />
+              </svg>
+            </div>
+            <div>
+              <h3>School principals</h3>
+              <p>
+                Add practical AI, electronics, and robotics to your campus using your existing computer
+                lab and one allotted room—without upfront lab capital expenditure or hiring full-time specialists.
+              </p>
+            </div>
+          </div>
+
+          <div class="audience-item">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <div>
+              <h3>Science, Commerce &amp; Arts students</h3>
+              <p>
+                Curiosity matters, not stream. Commerce students build workflow agents, Arts students
+                build interactive systems, and Science students connect sensors to code.
+              </p>
+            </div>
+          </div>
+
+          <div class="audience-item">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <div>
+              <h3>Parents</h3>
+              <p>
+                Structured group mentorship, safe classroom hardware practices, and tangible projects
+                that build real technical confidence before college.
+              </p>
+            </div>
+          </div>
+
+          <div class="audience-item">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <line x1="9" y1="1" x2="9" y2="4" /><line x1="15" y1="1" x2="15" y2="4" />
+                <line x1="9" y1="20" x2="9" y2="23" /><line x1="15" y1="20" x2="15" y2="23" />
+              </svg>
+            </div>
+            <div>
+              <h3>Trained student TAs &amp; mentors</h3>
+              <p>
+                Consistent, reliable workshop delivery led by our core mentorship team alongside
+                trained teaching assistants so every group of 5 gets hands-on debugging help.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sketch your workshop -->
+    <section id="sketch" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Interactive Preview</p>
+          <h2>Sketch your workshop</h2>
+          <p>
+            Choose a track, starting level, and duration to preview a sample progression. It is a
+            starting point—we refine exact projects together with your school.
+          </p>
+        </div>
+
+        <div class="sketch-layout">
+          <div class="sketch-controls">
+            <div>
+              <span class="control-group-label">Program</span>
+              <div class="pill-group" role="group" aria-label="Select program">
+                <button type="button" class="pill-btn" data-group="program" data-value="AI / ML">AI / ML</button>
+                <button type="button" class="pill-btn active" data-group="program" data-value="Agentic AI">Agentic AI</button>
+                <button type="button" class="pill-btn" data-group="program" data-value="Electronics">Electronics</button>
+                <button type="button" class="pill-btn" data-group="program" data-value="Robotics">Robotics</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="control-group-label">Level</span>
+              <div class="pill-group" role="group" aria-label="Select level">
+                <button type="button" class="pill-btn active" data-group="level" data-value="Beginner">Beginner</button>
+                <button type="button" class="pill-btn" data-group="level" data-value="Intermediate">Intermediate</button>
+                <button type="button" class="pill-btn" data-group="level" data-value="Advanced">Advanced</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="control-group-label">Length</span>
+              <div class="pill-group" role="group" aria-label="Select length">
+                <button type="button" class="pill-btn active" data-group="length" data-value="3">Sprint · 3 months</button>
+                <button type="button" class="pill-btn" data-group="length" data-value="6">Semester · 6 months</button>
+                <button type="button" class="pill-btn" data-group="length" data-value="12">Year · 12 months</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sketch-output" aria-live="polite">
+            <h3 id="sketch-title">Agentic AI — Beginner — Sprint (3 months)</h3>
+            <ul id="sketch-roadmap" class="roadmap-list"></ul>
+            <p id="sketch-note" class="sketch-note"></p>
+            <div class="sketch-actions">
+              <a href="b2school.html" class="btn btn-primary">Click Here for Full B2School Details</a>
+              <a href="#contact" id="use-sketch-btn" class="btn btn-secondary">Use this in enquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Navy Vision Banner + Custom Kit Showcase -->
+    <section id="vision" class="vision-banner">
+      <div class="container vision-grid">
+        <div>
+          <h2>Practical tech shouldn’t wait until college—or stop at one stream</h2>
+          <p>
+            West Bengal has no shortage of bright, curious students; what is often missing is an
+            early, structured space to wire a circuit, build an AI workflow, and test ideas with
+            their own hands.
+          </p>
+          <p>
+            Based in Siliguri, ToggleMind Labs brings the mentors, curriculum, and Custom Kits—and
+            partners with school principals who can offer computer lab access and one allotted room
+            so students across Science, Commerce, and Arts can learn by building together.
+          </p>
+          <div class="vision-banner-actions">
+            <a href="b2school.html" class="btn btn-accent">Explore the B2School Partnership Model</a>
+            <a href="founder.html" class="btn btn-secondary">Meet the Founder</a>
+          </div>
+        </div>
+
+        <aside class="kit-showcase-card" aria-label="ToggleMind Custom Kits Showcase">
+          <div class="kit-card-head">
+            <img src="assets/logo1.jpg" alt="ToggleMind Labs sticker crest" class="kit-sticker-logo" />
+            <div>
+              <h3>ToggleMind Custom Kits</h3>
+              <span>Curated hardware kits for 10 groups of 5</span>
+            </div>
+          </div>
+          <ul class="kit-highlights">
+            <li><strong>Progressive quarterly kits</strong> scaling from starter sensors to autonomous rovers.</li>
+            <li><strong>Classroom-ready curation</strong> with B2B bulk sourcing and component spares.</li>
+            <li><strong>ToggleMind Labs branding</strong> including official logo stickers and wear/tear upkeep.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Mascot & Expandable FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Quick Answers</p>
+          <h2>Frequently asked by principals, parents &amp; students</h2>
+          <p>
+            Everything you need to know about streams, campus space, safety, and getting started.
+          </p>
+        </div>
+
+        <div class="faq-layout">
+          <aside class="mascot-card" aria-label="Toggie the ToggleMind Bot mascot">
+            <svg class="mascot-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="mascotTitle">
+              <title id="mascotTitle">Toggie, the friendly ToggleMind Labs helper robot</title>
+              <!-- Shadow -->
+              <ellipse cx="100" cy="180" rx="46" ry="9" fill="#E2E8F0" />
+              <g class="mascot-float">
+                <!-- Antenna -->
+                <circle class="mascot-antenna-ring" cx="100" cy="30" r="10" fill="none" stroke="#38BDF8" stroke-width="2.5" />
+                <line x1="100" y1="36" x2="100" y2="54" stroke="#0A1132" stroke-width="4" stroke-linecap="round" />
+                <circle cx="100" cy="30" r="7" fill="#1D4ED8" stroke="#0A1132" stroke-width="3" />
+                <!-- Left Arm -->
+                <path d="M52 118 C36 122, 34 140, 44 148" fill="none" stroke="#0A1132" stroke-width="7" stroke-linecap="round" />
+                <circle cx="44" cy="148" r="6" fill="#1D4ED8" />
+                <!-- Waving Right Arm -->
+                <g class="mascot-wave">
+                  <path d="M148 118 C164 108, 172 92, 166 78" fill="none" stroke="#0A1132" stroke-width="7" stroke-linecap="round" />
+                  <circle cx="166" cy="78" r="7" fill="#38BDF8" stroke="#0A1132" stroke-width="2.5" />
+                </g>
+                <!-- Body -->
+                <rect x="60" y="108" width="80" height="54" rx="16" fill="#1D4ED8" stroke="#0A1132" stroke-width="4" />
+                <rect x="78" y="122" width="44" height="24" rx="6" fill="#FFFFFF" />
+                <circle cx="90" cy="134" r="4" fill="#0284C7" />
+                <rect x="100" y="131" width="14" height="6" rx="3" fill="#0A1132" />
+                <!-- Head -->
+                <rect x="50" y="54" width="100" height="64" rx="20" fill="#0A1132" />
+                <rect x="62" y="66" width="76" height="40" rx="12" fill="#16214D" stroke="#38BDF8" stroke-width="2" />
+                <!-- Eyes & Smile -->
+                <ellipse class="mascot-eye" cx="84" cy="84" rx="6" ry="8" fill="#38BDF8" />
+                <ellipse class="mascot-eye" cx="116" cy="84" rx="6" ry="8" fill="#38BDF8" />
+                <path d="M88 96 Q100 103, 112 96" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+              </g>
+            </svg>
+            <h3>Meet Toggie</h3>
+            <p class="mascot-caption">
+              Curiosity matters, not stream or class—every student starts hands-on from day one.
+            </p>
+          </aside>
+
+          <div class="faq-list">
+            <article class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>Do students need prior coding or a Science-only background?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>
+                    No. ToggleMind Labs welcomes curious students across Science, Commerce, and Arts
+                    alike. We start from clear fundamentals and tailor projects to each cohort’s age
+                    and interests.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Does our school need to build a brand-new robotics lab first?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>
+                    Not at all. We use your existing computer lab for AI / ML and Agentic AI sessions,
+                    plus one allotted classroom for Electronics and Robotics—bringing ToggleMind Custom
+                    Kits and mentors directly to campus.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>How are batches organized so every student gets hands-on time?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>
+                    Each 50-student batch is organized into 10 working teams of 5 students, supported
+                    by mentors and trained student teaching assistants across 8 classes per month.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Where can principals review the full B2School financial &amp; schedule model?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  <p>
+                    Visit our <a href="b2school.html" class="inline-link">B2School Model page</a> for
+                    the complete week-by-week 8-class schedule, quarterly Custom Kits roadmap, and
+                    transparent ₹40,000/month allocation split.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">Direct Principal &amp; School Contact</p>
+          <h2>Start a conversation with ToggleMind Labs</h2>
+          <p class="muted-copy mb-0">
+            Based in <strong>Siliguri, West Bengal</strong>. Reach out directly by email or phone
+            to review lab space, discuss a batch for your school, or meet <a href="founder.html" class="inline-link">our founder</a>.
+          </p>
+          <div id="enquiry-draft" class="enquiry-draft" role="status"></div>
+        </div>
+
+        <div class="contact-list">
+          <div class="contact-row">
+            <div>
+              <span class="contact-label">Email</span>
+              <a class="contact-link" href="mailto:togglemindlabs@gmail.com?subject=ToggleMind%20Labs%20B2School%20Partnership">
+                togglemindlabs@gmail.com
+              </a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="togglemindlabs@gmail.com" aria-label="Copy email address togglemindlabs@gmail.com">
+              Copy
+            </button>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <span class="contact-label">Phone / WhatsApp</span>
+              <a class="contact-link" href="tel:+916296113701">+91 62961-13701</a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="+91 62961-13701" aria-label="Copy phone number +91 62961-13701">
+              Copy
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo2.jpg" alt="ToggleMind Labs logo" class="footer-logo" />
+          <div>
+            <p><strong>ToggleMind Labs</strong> • Siliguri, West Bengal</p>
+            <p class="small-print">Curiosity Matters, Not Stream or Class</p>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="b2school.html">B2School Model</a>
+          <a href="collaborations.html">Schools</a>
+          <a href="founder.html">Founder</a>
+          <a href="#contact">Contact</a>
+          <a href="legal.html">Legal &amp; Copyright</a>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>© 2026 ToggleMind Labs. All Rights Reserved. Unauthorized copying or impersonation is prohibited.</span>
+        <span>Verified Channels: togglemindlabs@gmail.com · +91 62961-13701 · <a href="legal.html">Verify Authenticity</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

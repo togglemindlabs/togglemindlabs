@@ -1,0 +1,10 @@
+/*
+  HTTP Security Headers (automatically applied by Cloudflare Pages / Netlify).
+  Note: GitHub Pages enforces HTTPS but ignores _headers; use Cloudflare proxy
+  in front of GitHub Pages to apply HTTP-level headers globally.
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none';

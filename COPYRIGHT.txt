@@ -1,0 +1,15 @@
+Copyright (c) 2026 ToggleMind Labs (Siliguri, West Bengal, India).
+All Rights Reserved.
+
+This website, its source code (HTML, CSS, JavaScript), brand name ("ToggleMind Labs"),
+logos, visual assets, curriculum materials, B2School partnership documentation, and
+Custom Kits specifications are the proprietary intellectual property of ToggleMind Labs.
+
+Unauthorized copying, mirroring, redistribution, derivative commercial use, or
+impersonation of ToggleMind Labs or its founder (Jyotirmoy Saha) is strictly prohibited
+without prior written permission from ToggleMind Labs.
+
+Official Contact Channels:
+- Email: togglemindlabs@gmail.com
+- Phone: +91 62961-13701
+- Founder LinkedIn: https://www.linkedin.com/in/jyotirmoy-saha-588557376
